@@ -7,6 +7,11 @@
     Title="jackpot_group_11">
 
     <ShellContent
+        Title="Game Screen"
+        ContentTemplate="{DataTemplate local:GameScreen}"
+        Route="Game-Screen" />
+
+    <ShellContent
         Title="Home"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />

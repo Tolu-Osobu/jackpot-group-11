@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="jackpot_group_11.GameScreen"
+             Title="GameScreen">
+    <VerticalStackLayout>
+        <Label 
+            Text="Game Screen"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Image
+            x:Name="_imgPlayerHand"/>
+        <Image
+            x:Name="_imgDealerHand"/>
+        <Image
+            x:Name="_imgAIPlayerHand"/>
+
+        <Button
+            x:Name="_btnHit"
+            Text="HIT"/>
+        <Button
+            x:Name="_btnStand"
+            Text="STAND"/>
+        <Button
+            x:Name="_btnPlaceBet"
+            Text="PLACE BET"/>
+        <Button
+            x:Name="_btnStart"
+            Text="START"/>
+        <Button
+            x:Name="_btnExit"
+            Text="EXIT"/>
+
+    </VerticalStackLayout>
+</ContentPage>
