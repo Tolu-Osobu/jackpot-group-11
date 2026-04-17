@@ -1,8 +1,18 @@
 ﻿using System;
 
-public class Class1
+public class Card 
 {
-	public Class1()
+	public string _suit;
+	public string _rank;
+	public int _value; 
+
+
+	public Card()
 	{
+	}
+
+	public int GetValue()
+	{
+		
 	}
 }

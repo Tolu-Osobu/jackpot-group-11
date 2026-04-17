@@ -1,3 +1,8 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="card.cs" />
+    <File Path="Deck.cs" />
+    <File Path="StatisticsManager.cs" />
+  </Folder>
   <Project Path="jackpot group 11/jackpot group 11.csproj" />
 </Solution>
