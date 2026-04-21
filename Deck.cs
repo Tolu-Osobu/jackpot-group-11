@@ -1,13 +1,12 @@
 ﻿using System;
 
+namespace BlackJackLib;
+
 public class Deck
 
 {
-	public  _card 
-	public Deck()
-	{
-		list<Card> = _card
-	}
+	private list<Card> =_card
+	
 
 	public void Shuffle() 
 	{
@@ -16,6 +15,9 @@ public class Deck
 
 	public Card Dealcard()
 	{
+		var card = _card;
+		_card.RemoveAt(0);
+		return card;
 
 	}
 }

@@ -1,4 +1,5 @@
 ﻿using System;
+namespace BlackJackLib;
 
 public class Card 
 {
@@ -7,12 +8,16 @@ public class Card
 	public int _value; 
 
 
+
 	public Card()
 	{
 	}
 
-	public int GetValue()
-	{
-		
-	}
+    public string Suit { get; set; }
+    public string Rank { get; set; }
+    public int Value { get; set; }
+
+
+    public int GetValue() => _value;
+	
 }

@@ -3,33 +3,45 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="jackpot_group_11.GameScreen"
              Title="GameScreen">
-    <VerticalStackLayout>
-        <Label 
-            Text="Game Screen"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-        <Image
-            x:Name="_imgPlayerHand"/>
-        <Image
-            x:Name="_imgDealerHand"/>
-        <Image
-            x:Name="_imgAIPlayerHand"/>
+    <VerticalStackLayout Spacing="20" Padding="30">
+        <Label Text="Player balance: $1000" FontSize="18"/>
 
-        <Button
-            x:Name="_btnHit"
-            Text="HIT"/>
-        <Button
-            x:Name="_btnStand"
-            Text="STAND"/>
-        <Button
-            x:Name="_btnPlaceBet"
-            Text="PLACE BET"/>
-        <Button
-            x:Name="_btnStart"
-            Text="START"/>
-        <Button
-            x:Name="_btnExit"
-            Text="EXIT"/>
+        <HorizontalStackLayout HorizontalOptions="Center">
+            <Image
+                x:Name="_imgPlayerHand"
+                Source="card_back.png"/>
+            <Image
+                x:Name="_imgDealerHand"
+                Source="card_back.png"/>
+            <Image
+                x:Name="_imgAIPlayerHand"
+                Source="card_back.png"/>
 
+
+        </HorizontalStackLayout>
+
+        <Entry Placeholder="Enter bet amount" x:Name="_entBet"/>
+        <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+            <Button
+                x:Name="_btnHit"
+                Text="HIT"/>
+            <Button
+                x:Name="_btnStand"
+                Text="STAND"/>
+            <Button
+                x:Name="_btnPlaceBet"
+                Text="PLACE BET"/>
+
+        </HorizontalStackLayout>
+        <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+            <Button
+                x:Name="_btnStart"
+                Text="START"/>
+            <Button
+                x:Name="_btnExit"
+                Text="EXIT"/>
+
+        </HorizontalStackLayout>
     </VerticalStackLayout>
+    
 </ContentPage>
